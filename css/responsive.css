@@ -1,0 +1,66 @@
+@media (max-width: 980px) {
+    .container {
+        width: min(100% - 32px, 1120px);
+    }
+    .main-nav {
+        display: none;
+    }
+    .hero-grid,
+    .approach-grid {
+        grid-template-columns: 1fr;
+        gap: 36px;
+    }
+    .hero-copy h1 {
+        font-size: 54px;
+    }
+    .car-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    .footer-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+    .hero-card img {
+        height: 310px;
+    }
+}
+@media (max-width: 620px) {
+    .header-actions {
+        display: none;
+    }
+    .hero--figma {
+        padding: 46px 0;
+    }
+    .hero-copy h1 {
+        font-size: 45px;
+    }
+    .section-head h2,
+    .approach-copy h2,
+    .cta-box h2 {
+        font-size: 32px;
+    }
+    .car-grid {
+        grid-template-columns: 1fr;
+    }
+    .approach-media {
+        grid-template-columns: 1fr;
+        grid-template-rows: auto;
+    }
+    .illus,
+    .illus--keys {
+        grid-column: auto;
+        grid-row: auto;
+        height: 220px;
+    }
+    .cta-actions,
+    .hero-actions {
+        flex-direction: column;
+        align-items: stretch;
+    }
+    .footer-grid {
+        grid-template-columns: 1fr;
+    }
+    .footer-bottom {
+        flex-direction: column;
+        gap: 8px;
+    }
+}

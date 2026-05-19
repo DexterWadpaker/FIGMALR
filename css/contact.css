@@ -1,0 +1,550 @@
+/* ==========================================================================
+   CONTACT PAGE - FIGMA EXACT MATCH
+   ========================================================================== */
+
+/* Базовый фон страницы */
+.contact-page-bg {
+  background: #F6F7F8;
+  margin: 0;
+  font-family: 'Inter', sans-serif;
+}
+
+/* --- Header --- */
+.figma-header {
+  background: #FFFFFF;
+  border-bottom: 1px solid #E2E8F0;
+  height: 65px;
+  display: flex;
+  align-items: center;
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 10;
+}
+
+.brand-text {
+  font-weight: 700;
+  font-size: 18px;
+  color: #0F172A;
+  letter-spacing: -0.27px;
+}
+
+.figma-nav {
+  display: flex;
+  gap: 36px;
+}
+
+.figma-nav a {
+  font-weight: 500;
+  font-size: 14px;
+  color: #334155;
+  text-decoration: none;
+  line-height: 20px;
+}
+
+.figma-nav a.is-active {
+  font-weight: 700;
+  color: #137FEC;
+  border-bottom: 2px solid #137FEC;
+  padding-bottom: 20px; /* Чтобы линия была по низу хедера */
+}
+
+/* --- Main Layout --- */
+.main-content-contact {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 89px 0 0 0; /* 65px header + 24px gap */
+  gap: 24px;
+}
+
+/* --- Hero Section --- */
+.contact-hero {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 94px 32px;
+  width: 960px;
+  height: 400px;
+  background: linear-gradient(180deg, rgba(0, 0, 0, 0.5) 0%, rgba(0, 0, 0, 0.7) 100%), url('../assets/images/img-20.png') center/cover;
+  border-radius: 12px;
+}
+
+.contact-hero__content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+  max-width: 672px;
+  text-align: center;
+}
+
+.contact-hero h1 {
+  font-weight: 900;
+  font-size: 60px;
+  line-height: 60px;
+  letter-spacing: -1.5px;
+  color: #FFFFFF;
+  margin: 0;
+}
+
+.contact-hero p {
+  font-weight: 400;
+  font-size: 18px;
+  line-height: 28px;
+  color: #E2E8F0;
+  margin: 0;
+}
+
+.hero-call-btn {
+  background: #137FEC;
+  border-radius: 8px;
+  padding: 0 24px;
+  height: 48px;
+  font-weight: 700;
+  font-size: 16px;
+  color: #FFFFFF;
+  display: inline-flex;
+  align-items: center;
+  text-decoration: none;
+}
+
+/* --- Contact Grid --- */
+.contact-grid-section {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  padding-bottom: 120px;
+}
+
+.contact-container {
+  display: flex;
+  gap: 60px; /* Расстояние между колонками */
+  width: 960px;
+  margin-top: 24px;
+}
+
+/* --- Form Side (Left) --- */
+.form-side {
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+  width: 456px;
+}
+
+.form-heading h2 {
+  font-weight: 700;
+  font-size: 30px;
+  line-height: 36px;
+  letter-spacing: -0.75px;
+  color: #0F172A;
+  margin: 0 0 8px 0;
+}
+
+.form-heading p {
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 24px;
+  color: #475569;
+  margin: 0;
+}
+
+.figma-form {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.form-row {
+  display: flex;
+  gap: 16px;
+}
+
+.input-group {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  width: 100%;
+}
+
+.input-group label {
+  font-weight: 600;
+  font-size: 14px;
+  line-height: 20px;
+  color: #0F172A;
+}
+
+.input-group input,
+.input-group textarea {
+  box-sizing: border-box;
+  background: #FFFFFF;
+  border: 1px solid #CBD5E1;
+  border-radius: 8px;
+  padding: 13px 16px;
+  font-family: 'Inter', sans-serif;
+  font-size: 16px;
+  color: #0F172A;
+  width: 100%;
+}
+
+.input-group input {
+  height: 48px;
+}
+
+.input-group textarea {
+  height: 154px;
+  padding: 16px;
+  resize: none;
+}
+
+.input-group input::placeholder,
+.input-group textarea::placeholder {
+  color: #6B7280;
+}
+
+.form-submit-btn {
+  background: #137FEC;
+  border-radius: 8px;
+  height: 56px;
+  width: 100%;
+  font-weight: 700;
+  font-size: 16px;
+  color: #FFFFFF;
+  box-shadow: 0px 10px 15px -3px rgba(19, 127, 236, 0.2), 0px 4px 6px -4px rgba(19, 127, 236, 0.2);
+  border: none;
+  cursor: pointer;
+}
+
+/* --- Details Side (Right) --- */
+.details-side {
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+  width: 456px;
+}
+
+.details-card {
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: row;
+  align-items: flex-start;
+  padding: 24px;
+  gap: 16px;
+  background: #FFFFFF;
+  border: 1px solid #E2E8F0;
+  border-radius: 12px;
+  height: 114px;
+}
+
+.card-icon-overlay {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 48px;
+  height: 48px;
+  background: rgba(19, 127, 236, 0.1);
+  border-radius: 9999px;
+  flex-shrink: 0;
+}
+
+.card-text {
+  display: flex;
+  flex-direction: column;
+}
+
+.card-text h3 {
+  font-weight: 700;
+  font-size: 16px;
+  line-height: 24px;
+  color: #0F172A;
+  margin: 0;
+}
+
+.card-text p {
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 20px;
+  color: #475569;
+  margin: 0;
+}
+
+/* Map Placeholder */
+.map-placeholder {
+  height: 256px;
+  background: #E2E8F0 url('../assets/images/img-14.png') center/cover;
+  border-radius: 12px;
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.map-pin-overlay {
+  background: rgba(0, 0, 0, 0.1);
+  position: absolute;
+  inset: 0;
+  border-radius: 12px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.map-pin-bg {
+  width: 36px;
+  height: 41px;
+  background: #FFFFFF;
+  border-radius: 9999px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  box-shadow: 0px 10px 15px -3px rgba(0, 0, 0, 0.1), 0px 4px 6px -4px rgba(0, 0, 0, 0.1);
+}
+
+/* Alert Box */
+.alert-box {
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: row;
+  align-items: flex-start;
+  padding: 24px;
+  gap: 8px;
+  background: rgba(19, 127, 236, 0.05);
+  border: 1px solid rgba(19, 127, 236, 0.2);
+  border-radius: 12px;
+}
+
+.alert-content h3 {
+  font-weight: 700;
+  font-size: 16px;
+  line-height: 24px;
+  color: #0F172A;
+  margin: 0;
+}
+
+.alert-content p {
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 20px;
+  color: #334155;
+  margin: 0;
+}
+
+/* --- Footer --- */
+.figma-footer {
+  background: #FFFFFF;
+  border-top: 1px solid #E2E8F0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 48px 0;
+  width: 100%;
+}
+
+.footer-container {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  width: 960px;
+  gap: 32px;
+}
+
+.footer-col {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.brand-col {
+  width: 216px;
+}
+
+.footer-brand {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.footer-desc {
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 23px;
+  color: #64748B;
+  margin: 0;
+}
+
+.footer-col h4 {
+  font-weight: 700;
+  font-size: 16px;
+  line-height: 24px;
+  color: #0F172A;
+  margin: 0;
+}
+
+.footer-col ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.footer-col ul li a {
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 20px;
+  color: #64748B;
+  text-decoration: none;
+}
+
+.newsletter-col p {
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 20px;
+  color: #64748B;
+  margin: 0;
+}
+
+.newsletter-input-group {
+  display: flex;
+  gap: 8px;
+  width: 216px;
+}
+
+.newsletter-input-group input {
+  flex-grow: 1;
+  height: 40px;
+  background: #FFFFFF;
+  border: 1px solid #CBD5E1;
+  border-radius: 8px;
+  padding: 10px 12px;
+  font-size: 14px;
+  color: #0F172A;
+}
+
+.btn-arrow {
+  width: 35px;
+  height: 32px;
+  background: #137FEC;
+  border-radius: 8px;
+  color: #FFFFFF;
+  border: none;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  cursor: pointer;
+  margin-top: 4px;
+}
+
+.footer-bottom-bar {
+  width: 960px;
+  border-top: 1px solid #F1F5F9;
+  padding-top: 32px;
+  margin-top: 48px;
+  text-align: center;
+}
+
+.footer-bottom-bar p {
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 20px;
+  color: #94A3B8;
+  margin: 0;
+}
+/* ==========================================================================
+   АДАПТИВНЫЙ ДИЗАЙН (Планшеты и мобильные телефоны)
+   ========================================================================== */
+
+/* Планшеты (до 1024px) */
+@media (max-width: 1024px) {
+  /* Снимаем жесткие ограничения по ширине и добавляем отступы по бокам */
+  .contact-hero,
+  .contact-container,
+  .footer-container,
+  .footer-bottom-bar {
+    width: 100%;
+    max-width: 100%;
+    padding-left: 24px;
+    padding-right: 24px;
+    box-sizing: border-box;
+  }
+
+  /* Перестраиваем сетку контактов (форму и карточки) одну под другую */
+  .contact-container {
+    flex-direction: column;
+    align-items: center;
+    gap: 48px;
+  }
+
+  /* Разрешаем им занимать всю ширину, но не больше 600px для красоты */
+  .form-side,
+  .details-side {
+    width: 100%;
+    max-width: 600px;
+  }
+
+  /* Разрешаем колонкам в футере переноситься на новую строку */
+  .footer-container {
+    flex-wrap: wrap;
+    justify-content: flex-start;
+  }
+  
+  .footer-col {
+    min-width: 200px; /* Чтобы не сжимались слишком сильно */
+  }
+}
+
+/* Мобильные телефоны (до 768px) */
+@media (max-width: 768px) {
+  /* Скрываем текстовое меню в шапке (оставляем логотип и кнопку Book Now) */
+  .figma-nav {
+    display: none; 
+  }
+
+  /* Уменьшаем Hero-секцию и размер шрифта заголовка */
+  .contact-hero {
+    height: auto;
+    padding: 60px 20px;
+    background: linear-gradient(180deg, rgba(0, 0, 0, 0.5) 0%, rgba(0, 0, 0, 0.7) 100%), url('../assets/images/img-17.png') center/cover no-repeat;
+  }
+
+  .contact-hero h1 {
+    font-size: 40px;
+    line-height: 46px;
+    letter-spacing: -1px;
+  }
+
+  .contact-hero p {
+    font-size: 16px;
+    line-height: 24px;
+  }
+
+  /* Форма: поля Имя и Email ставим друг под друга, а не в ряд */
+  .form-row {
+    flex-direction: column;
+  }
+
+  /* Уменьшаем заголовок формы */
+  .form-heading h2 {
+    font-size: 26px;
+    line-height: 32px;
+  }
+
+  /* Футер: выстраиваем все колонки строго вертикально */
+  .footer-container {
+    flex-direction: column;
+    gap: 32px;
+  }
+
+  .brand-col {
+    width: 100%;
+  }
+
+  /* Поле ввода для подписки растягиваем на весь экран */
+  .newsletter-input-group {
+    width: 100%;
+    max-width: 100%;
+  }
+}

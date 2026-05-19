@@ -1,0 +1,76 @@
+.hero--figma {
+    padding: 74px 0 78px;
+    background: #f7f9fc;
+}
+.hero-grid {
+    display: grid;
+    grid-template-columns: 1fr 520px;
+    gap: 74px;
+    align-items: center;
+}
+.hero-copy h1 {
+    margin: 0;
+    color: #07162f;
+    font-size: 70px;
+    line-height: 0.92;
+    letter-spacing: -0.07em;
+}
+.hero-copy h1 span {
+    color: #1683ff;
+}
+.hero-text {
+    width: min(440px, 100%);
+    margin: 22px 0 28px;
+    color: #5d6b82;
+    font-size: 17px;
+    line-height: 1.75;
+}
+.hero-actions {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+}
+.trusted-row {
+    margin-top: 30px;
+    display: flex;
+    align-items: center;
+    gap: 13px;
+    color: #536179;
+    font-size: 13px;
+    font-weight: 700;
+}
+.avatar-stack {
+    display: flex;
+}
+.avatar-stack img {
+    width: 28px;
+    height: 28px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 2px solid #fff;
+    margin-left: -8px;
+}
+.avatar-stack img:first-child {
+    margin-left: 0;
+}
+.hero-card {
+    position: relative;
+    border-radius: 2px;
+    background: #fff;
+    padding: 0;
+    box-shadow: 0 28px 58px rgba(8, 28, 56, 0.24);
+    overflow: hidden;
+}
+.hero-card img {
+    width: 100%;
+    height: 352px;
+    object-fit: cover;
+}
+.grid,
+.split,
+.search-panel,
+.main,
+.hero,
+.hero__content {
+    display: initial;
+}
